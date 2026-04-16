@@ -1,0 +1,244 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: arial;
+}
+
+body {
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.what{
+    display: flex;
+    gap:10px;
+    cursor: pointer;
+    align-items: center;
+}
+
+.lio{
+    font-size:28px;
+}
+.footer{
+    height:300px;
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: auto;
+    justify-content: space-between;
+}
+.social{
+    display: flex;
+    height:70%;
+    align-items: center;
+    justify-content: center;
+    width:100%;
+    color:white;
+    background: rgb(116, 140, 165);
+}
+.hum{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30%;
+    width:100%;
+    font-size: 1.46rem;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    background: rgb(94, 94, 231);
+}
+
+::-webkit-scrollbar {
+    background: transparent;
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: skyblue;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(135, 207, 235, 0.825);
+    border-radius: 10px;
+}
+
+.hu {
+    position: relative;
+    display: flex;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+}
+
+.searchdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    height: 60px;
+    background: linear-gradient(skyblue, transparent);
+}
+
+.text {
+    height: 45px;
+    width: 100%;
+    padding: 10px 20px 10px 50px;
+    border-radius: 2rem;
+    outline: none;
+    border: none;
+    font-size: 1.2rem;
+}
+
+.text::placeholder {
+    color: blue;
+    letter-spacing: 2px;
+    font-family: arial;
+}
+
+.text:focus {
+    border: 2px solid blue;
+    transition: all 0.2s ease-in;
+}
+
+.fa-magnifying-glass {
+    position: absolute;
+    left: 19px;
+    color: blue;
+}
+
+.name {
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+.content {
+    display: flex;
+    width: 55%;
+    align-items: center;
+    padding: 20px;
+    margin-top: 20px;
+    gap: 3rem;
+}
+.box:hover{
+    transform: scale(1.012);
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.nothing{
+    text-align: center;
+    padding: 20px;
+}
+.box {
+    box-shadow: 10px 10px 12px rgba(216, 240, 244, 0.811),
+        -10px -10px 12px rgba(216, 240, 244, 0.811);
+    border-radius: 2rem;
+    height: 17rem;
+      transition:transform 0.2s ease-in-out;
+    width: 55rem;
+    display: flex;
+    cursor: pointer;
+    justify-content: space-around;
+    align-items: center;
+    animation: animate 0.3s ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+}
+
+@keyframes animate {
+    from {
+        opacity: 0;
+        transform: translateY(50px) scale(1.4);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.img {
+    height: 100%;
+    border-radius: 2rem;
+    width: 100%;
+    object-fit: contain;
+}
+.image{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:75%;
+    width:40%;
+    overflow: hidden;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.txt{
+    text-wrap: wrap;
+    font-size: 1.2rem;
+}
+a{
+    text-decoration: none;
+    color: rgb(74, 61, 250);
+}
+@media (max-width:600px){
+    .name{
+        font-size: 1.35rem;
+    }
+    .content{
+        width:80%;
+    }
+    .box{
+        flex-direction: column;
+        height:22rem;
+        width:100%;
+    }
+    .txt{
+        font-size: 1rem;
+        text-align: center;
+    }
+    .info{
+        gap:10px;
+        justify-content: center;
+        align-items: center;
+    }
+    .image{
+        height: 50%;
+        width:80%;
+    }
+    .text{
+        font-size: 1.2rem;
+    }
+    .name{
+        letter-spacing: 0px;
+    }
+    .searchdiv{
+        flex-direction: column;
+        height:130px;
+        justify-content: center;
+        gap:10px;
+    }
+    .hu{
+        width:70%;
+    }
+}

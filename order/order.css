@@ -1,0 +1,122 @@
+.mai{
+    width:100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin:30px 0;
+    gap: 50px;
+}
+.inf{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.mid{
+    display: flex;
+    justify-content: space-around;
+}
+.oname{
+    font-size: 1.4rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+}
+.order{
+    box-shadow: 10px 10px 12px rgba(216, 240, 244, 0.811),
+        -10px -10px 12px rgba(216, 240, 244, 0.811);
+    display: flex;
+    flex-direction: column;
+    border-radius: 2rem;
+    width: 70%;
+    gap:20px;
+    padding: 20px 10px;
+    animation: animate 0.3s ease-in-out;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+}
+
+@keyframes animate {
+    from {
+        opacity: 0;
+        transform: translateY(50px) scale(1.4);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.up{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.down{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:200px;
+    width:300px;
+    overflow: hidden;
+    border-radius: 2rem;
+}
+.img1{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+.can{
+    padding: 20px 30px;
+    font-size: 1.2rem;
+    border-radius: 1rem;
+    border:2px solid red;
+    color: red;
+    background: white;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    outline:none;
+    cursor: pointer;
+    transition:all 0.2s ease;
+}
+.can:hover{
+    background: red;
+    color:white;
+}
+p{
+    text-align: center;
+    padding: 20px;
+}
+@media (max-width:600px){
+    .order{
+        width: 80%;
+    }
+    .mid{
+        flex-direction: column;
+        gap:10px;
+        padding: 10px;
+    }
+    .up{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .oname{
+        font-size: 1.3rem;
+    }
+    .inf{
+        padding: 10px;
+    }
+    .down{
+        flex-direction: column;
+        gap:10px;
+    }
+    .can{
+        font-size: 1rem;
+        padding: 15px 20px;
+    }
+}
